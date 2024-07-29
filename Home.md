@@ -1,14 +1,7 @@
-# Home
-Welcome to the sigalign wiki!
-
 ## Requirements to Build
 
 - `rustc` >= 1.65.0
 - `cmake`: (for all build targets except WASM) to boost the indexing of Reference.
-
-## Requirements to Build
-
-
 
 ## Supported Alignment Algorithms
 
